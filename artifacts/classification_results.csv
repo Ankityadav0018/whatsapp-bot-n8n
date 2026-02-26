@@ -1,0 +1,7 @@
+Model,Accuracy,Precision,Recall,F1,CV_Acc
+LogisticRegression,0.7275,0.7304,0.7275,0.7282,0.749
+RandomForestClassifier,0.7925,0.7926,0.7925,0.7926,0.8057
+GradientBoostingClassifier,0.8075,0.8074,0.8075,0.8074,0.7882
+DecisionTreeClassifier,0.735,0.7353,0.735,0.7351,0.7223
+SVC,0.76,0.762,0.76,0.7605,0.7599
+KNNClassifier,0.6875,0.6859,0.6875,0.6854,0.7273

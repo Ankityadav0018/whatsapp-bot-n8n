@@ -1,0 +1,23 @@
+artifact_path: /Users/ankityadav/Downloads/pep projects/Whatsapp-bot-n8n-main/mlruns/1/models/m-d6d9e03ec1df44409349b09576b47820/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.10.0
+model_id: m-d6d9e03ec1df44409349b09576b47820
+model_size_bytes: 99539
+model_uuid: m-d6d9e03ec1df44409349b09576b47820
+prompts: null
+run_id: 4a312934ab564c068873d7ca571fd6e9
+utc_time_created: '2026-02-26 12:27:16.404993'
